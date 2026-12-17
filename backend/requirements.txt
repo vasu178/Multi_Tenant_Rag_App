@@ -1,0 +1,50 @@
+# FastAPI and ASGI Server
+fastapi
+uvicorn[standard]
+python-multipart
+
+# Configuration and Validation
+pydantic
+pydantic-settings
+python-dotenv
+email-validator
+
+# PostgreSQL and ORM
+sqlalchemy
+psycopg[binary]
+alembic
+
+# Authentication and Security
+pyjwt
+pwdlib[argon2]
+
+# Vector Database
+chromadb
+
+# Embedding and Machine Learning
+sentence-transformers
+torch
+numpy
+
+# Document Parsing
+pymupdf
+python-docx
+
+# Text Processing and Chunking
+langchain-text-splitters
+
+# Background Task Processing
+celery
+redis
+
+# HTTP Requests
+httpx
+requests
+
+# Testing
+pytest
+pytest-asyncio
+pytest-cov
+
+# Code Quality
+ruff

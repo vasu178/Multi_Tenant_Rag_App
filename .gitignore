@@ -1,0 +1,26 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Frontend
+node_modules/
+dist/
+
+# Testing
+.pytest_cache/
+.ruff_cache/
+.coverage
+
+# Local storage
+uploads/
+chroma_data/
+model_cache/
+
+# Logs
+*.log
