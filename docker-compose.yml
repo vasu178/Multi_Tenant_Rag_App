@@ -1,0 +1,27 @@
+services:
+
+  chromadb:
+    image: chromadb/chroma:latest
+    container_name: rag_chromadb
+    restart: unless-stopped
+
+    ports:
+      - "127.0.0.1:8001:8000"
+
+    volumes:
+      - chroma_data:/data
+
+  redis:
+    image: redis:7-alpine
+    container_name: rag_redis
+    restart: unless-stopped
+
+    ports:
+      - "127.0.0.1:6379:6379"
+
+    volumes:
+      - redis_data:/data
+
+volumes:
+  chroma_data:
+  redis_data:
